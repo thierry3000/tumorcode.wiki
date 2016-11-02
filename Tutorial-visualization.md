@@ -1,0 +1,30 @@
+# Introduction
+In order to visualize the simulation results we followed two separate approaches: on the one hand support wrapping the simulation results to povray and on the other hand export it in a paraview compatible format.
+# povray
+
+# ParaView
+## How to get it?
+For ubuntu type `sudo apt-get install paraview` to the console.
+## Get data in ParaView compatible format?
+In the Tutorial - Simulation section we showed how to create a .h5 file which contains vessel information. Assume it is named "vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5". 
+
+`python2 /path/to/tumorcode_instll/tc_install/py/krebs/hdfvessels2vtk.py vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5 vessels`
+
+after successful execution you should get file named: "vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00-vessels-vessels.vtk". 
+
+Open paraview, right click into the Pipeline Browser and open the just created file. Click Apply. 
+
+To render the data as tubes click:
+* Filters-->Alphabetical-->Tubes
+* Apply
+* in the Properties register chose: Vary Radius: "By Absolute Scalar
+* Apply
+* in the Coloring register chose: "pressure at node"
+
+To get so some quantitative information e.g. about the pressure distribution within the network click:
+* Filters-->Data analysis-->Histogram
+* Apply
+* in the Properties register chose: Select Input Array: "pressure_at_node"
+* Apply
+
+[[https://github.com/thierry3000/tumorcode/wiki/images/Screenshot_ParaView.png]]
