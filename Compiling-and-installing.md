@@ -11,6 +11,8 @@
 
 ## Successfully built and run on
 - 4.1.11-gentoo-ARCH
+- 4.1.7-hardened-r1-ARCH
+- SMP Debian 3.2.68-1+deb7u5 x86_64 GNU/Linux
 - Ubuntu 16.04 4.4.0-45-generic #66-Ubuntu
 - Ubuntu 14.04 4.2.0-27-generic #32
 
