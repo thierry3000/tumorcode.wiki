@@ -1,1 +1,1 @@
-For more information see http://www.uni-saarland.de/fak7/rieger/homepage/research/tumor/tumor.html
+For scientific information see http://www.uni-saarland.de/fak7/rieger/homepage/research/tumor/tumor.html ![](https://github.com/thierry3000/tumorcode/wiki/master/imgages/tumor_footer.jpg)
