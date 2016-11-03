@@ -5,7 +5,7 @@ In order to visualize the simulation results we followed two separate approaches
 # ParaView
 ## How to get it?
 For ubuntu type `sudo apt-get install paraview` to the console.
-## Get data in ParaView in compatible format?
+## Get data in ParaView compatible format?
 In the Tutorial - Simulation section we showed how to create a .h5 file which contains vessel information. Assume it is named "vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5". 
 
 `python2 /path/to/tumorcode_instll/tc_install/py/krebs/hdfvessels2vtk.py vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5 vessels`
