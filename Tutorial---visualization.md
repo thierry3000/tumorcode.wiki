@@ -11,7 +11,7 @@ In the Tutorial - Simulation section we showed how to create a .h5 file which co
 `python2 /path/to/tumorcode_instll/tc_install/py/krebs/hdfvessels2vtk.py vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5 vessels`
 
 after successful execution you should get file named: "vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00-vessels-vessels.vtk". 
-[[https://github.com/thierry3000/tumorcode/wiki/images/Screenshot_ParaView.png|alt=octocat]]
+
 Open paraview, right click into the Pipeline Browser and open the just created file. Click Apply. 
 
 To render the data as tubes click:
@@ -27,4 +27,4 @@ To get so some quantitative information e.g. about the pressure distribution wit
 * in the Properties register chose: Select Input Array: "pressure_at_node"
 * Apply
 
-
+[[https://github.com/thierry3000/tumorcode/wiki/images/Screenshot_ParaView.png]]
