@@ -1,2 +1,0 @@
-
-#Quick tutorial -- Visualization
