@@ -9,10 +9,10 @@
 - numpycpp
 (https://github.com/DaWelter/numpycpp)
 
-## Successfully built on
+## Successfully built and run on
 - 4.1.11-gentoo-ARCH
 - Ubuntu 16.04 4.4.0-45-generic #66-Ubuntu
-- Ubuntu 14.04 
+- Ubuntu 14.04 4.2.0-27-generic #32
 
 ## Build process
 
