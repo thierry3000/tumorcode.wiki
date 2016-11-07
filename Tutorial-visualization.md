@@ -1,14 +1,27 @@
 # Introduction
-In order to visualize the simulation results we followed two separate approaches: on the one hand support wrapping the simulation results to povray and on the other hand export it in a paraview compatible format.
+In order to visualize the simulation results we followed two separate approaches: on the one hand we support wrapping the simulation results to povray and on the other hand export it in a paraview compatible format.
+In the _Tutorial simulation_ section we created the file `vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5` this will be used for visualization here.
+
 # povray
+## How to get it?
+* For ubuntu type `sudo apt-get install povray` to the console.
+
+* For other: see http://www.povray.org/
+
+## Usage
+* help: `submitPovrayRender -h`
+
 
 # ParaView
 ## How to get it?
-For ubuntu type `sudo apt-get install paraview` to the console.
+* For ubuntu type `sudo apt-get install paraview` to the console.
+
+* For other: see http://www.paraview.org/
+
 ## Get data in ParaView compatible format?
 In the Tutorial - Simulation section we showed how to create a .h5 file which contains vessel information. Assume it is named "vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5". 
 
-`python2 /path/to/tumorcode_instll/tc_install/py/krebs/hdfvessels2vtk.py vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5 vessels`
+`python2 /path/to/tumorcode_install/tc_install/py/krebs/hdfvessels2vtk.py vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5 vessels`
 
 after successful execution you should get file named: "vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00-vessels-vessels.vtk". 
 
