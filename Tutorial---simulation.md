@@ -30,4 +30,6 @@ Run `submitDetailedO2` to get help.
 
 `submitDetailedO2 default vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5 vessels` 
 
-will launch a simulation. Again parameters could be found and modified in `/py/krebsjobs/parameters/parameterSetsO2.py`. The outputfile `o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default.h5` should be created.
+will launch a simulation. Again parameters could be found and modified in `/py/krebsjobs/parameters/parameterSetsO2.py`. 
+
+The outputfile `o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default.h5` should be created.
