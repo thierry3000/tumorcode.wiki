@@ -24,11 +24,29 @@ Our povray wrapper automatically recognizes the kind of simulation you provide a
 ### Vessels
 `submitPovrayRender vessels-tutorialVessels-typeI-9x11L130-sample00.h5 vessels`
 
+creates the outputfile `vessels-tutorialVessels-typeI-9x11L130-sample00vessels_pressure.png`
+
+[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/vessels-tutorialVessels-typeI-9x11L130-sample00vessels_pressure.png]]
+
 ### Faketumor
 `submitPovrayRender -f fakeTum-tutorialVessels-typeI-sample00-default.h5 out0001`
 
-Note: the `-f` flag tells the program to ignore uncirculated vessels in the representation.
+creates the outputfile `fakeTum-tutorialVessels-typeI-sample00-default-out0001.png_slice.png`. Note: the `-f` flag tells the program to ignore uncirculated vessels in the representation.
 
+[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/fakeTum-tutorialVessels-typeI-sample00-default-out0001.png_slice.png]]
+### Bulk Tumors
+`submitPovrayRender tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial.h5 out0002`
+
+creates the outputfile `tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png`
+
+[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png]
+
+### Detailed O2
+`tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png`
+
+creates the outputfiles `o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_po2vessels.png`, `o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_hboconc.png`, `o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_saturation.png`
+
+[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_po2vessels.png]
 
 # ParaView
 ## How to get it?
