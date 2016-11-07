@@ -39,14 +39,14 @@ creates the outputfile `fakeTum-tutorialVessels-typeI-sample00-default-out0001.p
 
 creates the outputfile `tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png`
 
-[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png]
+[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png]]
 
 ### Detailed O2
 `tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png`
 
 creates the outputfiles `o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_po2vessels.png`, `o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_hboconc.png`, `o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_saturation.png`
 
-[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_po2vessels.png]
+[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_po2vessels.png]]
 
 # ParaView
 ## How to get it?
