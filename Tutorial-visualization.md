@@ -11,6 +11,24 @@ In the _Tutorial simulation_ section we created the file `vessels-q2d_mini_test_
 ## Usage
 * help: `submitPovrayRender -h`
 
+Completing the simulation tutorial your should see the following files:
+
+* vessels-tutorialVessels-typeI-9x11L130-sample00.h5
+* fakeTum-tutorialVessels-typeI-sample00-default.h5
+* tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial.h5
+* o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default.h5
+
+Our povray wrapper automatically recognizes the kind of simulation you provide an runs the renderer accordingly. 
+
+## Examples
+### Vessels
+`submitPovrayRender vessels-tutorialVessels-typeI-9x11L130-sample00.h5 vessels`
+
+### Faketumor
+`submitPovrayRender -f fakeTum-tutorialVessels-typeI-sample00-default.h5 out0001`
+
+Note: the `-f` flag tells the program to ignore uncirculated vessels in the representation.
+
 
 # ParaView
 ## How to get it?
