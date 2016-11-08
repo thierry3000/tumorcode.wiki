@@ -1,6 +1,6 @@
 # Introduction
 In order to visualize the simulation results we followed two separate approaches: on the one hand we support wrapping the simulation results to povray and on the other hand export it in a paraview compatible format.
-In the _Tutorial simulation_ section we created the file `vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5` this will be used for visualization here.
+In the _Tutorial A simulation_ section we created the file `vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5` this will be used for visualization here.
 
 # povray
 ## How to get it?
