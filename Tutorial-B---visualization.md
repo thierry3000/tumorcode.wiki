@@ -1,6 +1,10 @@
 # Introduction
 In order to visualize the simulation results we followed two separate approaches: on the one hand we support wrapping the simulation results to povray and on the other hand export it in a paraview compatible format.
-In the _Tutorial A simulation_ section we created the file `vessels-q2d_mini_test_Pdefault-typeI-13x5L130-sample00.h5` this will be used for visualization here.
+In the _Tutorial A simulation_ section we created the following files which will be used here:
+* vessels-default-typeI-7x9L130-sample00.h5
+* fakeTum-default-typeI-sample00-default.h5
+* tumBulk-default-typeI-sample00-bulktissue_tutorial.h5
+* o2_vessels-default-typeI-7x9L130-sample00_default.h5
 
 # povray
 ## How to get it?
@@ -11,42 +15,33 @@ In the _Tutorial A simulation_ section we created the file `vessels-q2d_mini_tes
 ## Usage
 * help: `submitPovrayRender -h`
 
-Completing the simulation tutorial your should see the following files:
-
-* vessels-tutorialVessels-typeI-9x11L130-sample00.h5
-* fakeTum-tutorialVessels-typeI-sample00-default.h5
-* tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial.h5
-* o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default.h5
-
 Our povray wrapper automatically recognizes the kind of simulation you provide an runs the renderer accordingly. 
 
 ## Examples
 ### Vessels
-`submitPovrayRender vessels-tutorialVessels-typeI-9x11L130-sample00.h5 vessels`
+`submitPovrayRender vessels-default-typeI-7x9L130-sample00.h5 vessels`
 
-creates the outputfile `vessels-tutorialVessels-typeI-9x11L130-sample00vessels_pressure.png`
-
-[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/vessels-tutorialVessels-typeI-9x11L130-sample00vessels_pressure.png]]
+creates the outputfile *vessels-default-typeI-7x9L130-sample00vessels_pressure.png*
 
 ### Faketumor
-`submitPovrayRender -f fakeTum-tutorialVessels-typeI-sample00-default.h5 out0001`
+`submitPovrayRender -f fakeTum-default-typeI-sample00-default.h5 out0001`
 
-creates the outputfile `fakeTum-tutorialVessels-typeI-sample00-default-out0001.png_slice.png`. Note: the `-f` flag tells the program to ignore uncirculated vessels in the representation.
+creates the outputfile `fakeTum-default-typeI-sample00-default-out0001.png_slice.png`. Note: the `-f` flag tells the program to ignore uncirculated vessels in the representation.
 
-[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/fakeTum-tutorialVessels-typeI-sample00-default-out0001.png_slice.png]]
+
 ### Bulk Tumors
-`submitPovrayRender tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial.h5 out0002`
+`submitPovrayRender tumBulk-default-typeI-sample00-bulktissue_tutorial.h5 out0002`
 
-creates the outputfile `tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png`
+creates the outputfile `tumBulk-default-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png`
 
-[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png]]
-
+All images should look similar to what we published.
+![](http://www.uni-saarland.de/fak7/rieger/homepage/research/tumor/tumorsnapshots3d.jpg)
+[[http://www.uni-saarland.de/fak7/rieger/homepage/research/tumor/tumorsnapshots3d.jpg|alt=octocat]]
 ### Detailed O2
-`tumBulk-tutorialVessels-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png`
+`submitPovrayRender o2_vessels-default-typeI-7x9L130-sample00_default.h5 po2/vessels`
 
-creates the outputfiles `o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_po2vessels.png`, `o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_hboconc.png`, `o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_saturation.png`
+creates the outputfiles *o2_vessels-default-typeI-7x9L130-sample00_default-po2_vessels_hboconc.png*,*o2_vessels-default-typeI-7x9L130-sample00_default-po2_vessels_po2vessels.png*,*o2_vessels-default-typeI-7x9L130-sample00_default-po2_vessels_saturation.png*
 
-[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/o2_vessels-tutorialVessels-typeI-9x11L130-sample00_default-po2_vessels_po2vessels.png]]
 
 # ParaView
 ## How to get it?
