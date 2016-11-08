@@ -35,12 +35,13 @@ creates the outputfile `fakeTum-default-typeI-sample00-default-out0001.png_slice
 creates the outputfile `tumBulk-default-typeI-sample00-bulktissue_tutorial-out0002.png_slice.png`
 
 All images should look similar to what we published.
-![](http://www.uni-saarland.de/fak7/rieger/homepage/research/tumor/tumorsnapshots3d.jpg)
-[[http://www.uni-saarland.de/fak7/rieger/homepage/research/tumor/tumorsnapshots3d.jpg]]
+
+[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/tumorsnapshots3d.png]]
 ### Detailed O2
 `submitPovrayRender o2_vessels-default-typeI-7x9L130-sample00_default.h5 po2/vessels`
 
 creates the outputfiles *o2_vessels-default-typeI-7x9L130-sample00_default-po2_vessels_hboconc.png*,*o2_vessels-default-typeI-7x9L130-sample00_default-po2_vessels_po2vessels.png*,*o2_vessels-default-typeI-7x9L130-sample00_default-po2_vessels_saturation.png*
+[[https://github.com/thierry3000/tumorcode/wiki/images/povray_examples/oxygendistributionfield.png]]
 
 
 # ParaView
