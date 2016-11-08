@@ -36,7 +36,7 @@ creates the outputfile `tumBulk-default-typeI-sample00-bulktissue_tutorial-out00
 
 All images should look similar to what we published.
 ![](http://www.uni-saarland.de/fak7/rieger/homepage/research/tumor/tumorsnapshots3d.jpg)
-[[http://www.uni-saarland.de/fak7/rieger/homepage/research/tumor/tumorsnapshots3d.jpg|alt=octocat]]
+[[http://www.uni-saarland.de/fak7/rieger/homepage/research/tumor/tumorsnapshots3d.jpg]]
 ### Detailed O2
 `submitPovrayRender o2_vessels-default-typeI-7x9L130-sample00_default.h5 po2/vessels`
 
