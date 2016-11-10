@@ -73,3 +73,5 @@ To get so some quantitative information e.g. about the pressure distribution wit
 * Apply
 
 [[https://github.com/thierry3000/tumorcode/wiki/images/Screenshot_ParaView.png]]
+
+[[https://github.com/thierry3000/tumorcode/wiki/images/Screenshot_ParaView2.png]]
