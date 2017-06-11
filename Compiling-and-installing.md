@@ -63,6 +63,7 @@ libptscotch-dev
 binutils-dev
 libiberty-dev
 libtrilinos-*
+cimg-dev
 `
 
 Our HDF5-cpp-wrapper is a lightweight c++ library around HDF5. Get it by
