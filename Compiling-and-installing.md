@@ -110,9 +110,6 @@ This software performs all computations locally, as opposed to distributed HPC.
 Therefore MPI is NOT required. However, it should do no harm if trilinos and
 other packages are linked to MPI.
 
-You might have to link against `libmpi_cxx.so` or do
-`$export LD_PRELOAD=/usr/lib/libmpi_cxx.so` prior to running our code, though.
-
 ### Ubuntu 14.04
 Since trilinos was added to ubuntu in 16.04 you have add it manually in previous versions. We recommend:
 https://launchpad.net/~nschloe/+archive/ubuntu/trilinos-nightly/
