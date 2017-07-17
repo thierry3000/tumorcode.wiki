@@ -114,6 +114,39 @@ other packages are linked to MPI.
 Since trilinos was added to ubuntu in 16.04 you have add it manually in previous versions. We recommend:
 https://launchpad.net/~nschloe/+archive/ubuntu/trilinos-nightly/
 
+#### Packages
+Note that the labeling and versions of the packages vary slightly between Ubuntu 14.04 and 16.04.
+Here is a list of debian packages you will need:
+`
+sudo apt-get install
+cmake
+gfortran
+libblas-dev
+liblapack-dev
+python2.7-dev
+libboost-dev
+libboost-python-dev
+python-numpy
+python-matplotlib
+libboost-program-options-dev
+libpng12-dev
+libtbb-dev
+libeigen3-dev
+python-h5py
+python-scipy
+povray
+mpi-default-dev
+libmumps-dev
+libsuperlu3-dev
+libhdf5-openmpi-dev
+libptscotch-dev
+binutils-dev
+libiberty-dev
+libtrilinos-*
+cimg-dev
+`
+#### BUG
+Unfortunately we are experiencing this bug, (https://github.com/trilinos/Trilinos/issues/1225) when configuring tumorcode at the moment.
 ### Compiling Trilinos without MPI
 
 We usually completely eliminate MPI from your build to avoid any potential for trouble.
