@@ -44,7 +44,7 @@ gfortran
 libblas-dev
 liblapack-dev
 python2.7-dev
-libboost-dev
+libboost-all-dev
 libboost-python-dev
 python-numpy
 python-matplotlib
