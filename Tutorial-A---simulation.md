@@ -52,7 +52,7 @@ will run the simulation an create an outputfile called *fakeTum-default-typeI-sa
 # Bulk tissue tumor
 Run `submitBulkTissue -h` to get help.
 
-`submitBulkTissue bulktissue_tutorial vessels-default-typeI-7x9L130-sample00.h5`
+`submitBulkTissue bulktissue_tutorial vessels-default-typeI-15x19L130-sample00.h5`
 
 will start the simulation. NOTE: on desktop PC this will take a few minutes. Analogously to the the fake tumor the parameterset 'bulktissue_tutorial' could be found in the file */py/krebsjobs/parameters/tumorParameters.py*.
 
@@ -61,8 +61,8 @@ The outputfile *tumBulk-default-typeI-sample00-bulktissue_tutorial.h5* should be
 #Extented oxygen model
 Run `submitDetailedO2` to get help.
 
-`submitDetailedO2 default vessels-default-typeI-7x9L130-sample00.h5 vessels` 
+`submitDetailedO2 default vessels-default-typeI-15x19L130-sample00.h5 vessels` 
 
 will launch a simulation. Again parameters could be found and modified in `/py/krebsjobs/parameters/parameterSetsO2.py`. 
 
-The outputfile *o2_vessels-default-typeI-7x9L130-sample00_default.h5* should be created.
+The outputfile *o2_vessels-default-typeI-15x19L130-sample00_default.h5* should be created.
