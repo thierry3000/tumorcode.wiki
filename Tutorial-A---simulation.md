@@ -35,17 +35,17 @@ We stored parameters as *python dict*. For most simulations you need to provide 
 ## Output
 The output files are in the *hdf* format and could easily be inspected with the help of *hdfview* (https://support.hdfgroup.org/products/java/hdfview/) or various other data handling software supporting that format.
 # Vesselgenerator
-To create a vesselnetwork system with the default parameter set run:
+To create a simple vesselnetwork system with the default parameter set run:
 
-`submitVesselgeneration -p default`
+`submitVesselgeneration -p default -t 8 -w 2000`
 
-If everything is set up properly this will create the file *vessels-default-typeI-7x9L130-sample00.h5* which we need as input for the following simulations.
+If everything is set up properly this will create the file *vessels-default-typeI-15x19L130-sample00.h5* which we need as input for the following simulations.
 
 # Faketumor
 Here we assume a simple tumor model for the sake of computational time. Again `submitFakeTum -h` could be helpful.
 In the following line we calculate a fake tumor with the parameter set name "default". The parameters corresponding to this type of simulation can be found in the file */py/krebsjobs/parameters/fakeTumorParams.py*
 
-`submitFakeTum default vessels-default-typeI-7x9L130-sample00.h5`
+`submitFakeTum default vessels-default-typeI-15x19L130-sample00.h5`
 
 will run the simulation an create an outputfile called *fakeTum-default-typeI-sample00-default.h5* 
 
