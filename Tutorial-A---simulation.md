@@ -61,7 +61,7 @@ The outputfile *tumBulk-default-typeI-sample00-bulktissue_tutorial.h5* should be
 #Extented oxygen model
 Run `submitDetailedO2` to get help.
 
-`submitDetailedO2 default vessels-default-typeI-15x19L130-sample00.h5 vessels` 
+`submitDetailedO2 default_o2 vessels-default-typeI-15x19L130-sample00.h5 vessels` 
 
 will launch a simulation. Again parameters could be found and modified in `/py/krebsjobs/parameters/parameterSetsO2.py`. 
 
