@@ -46,7 +46,7 @@ creates the outputfiles *o2_vessels-default-typeI-7x9L130-sample00_default-po2_v
 
 # ParaView
 ## How to get it?
-* For ubuntu type `sudo apt-get install paraview` to the console.
+* For ubuntu type `sudo apt-get install paraview python-vtk` to the console.
 
 * For other: see http://www.paraview.org/
 
