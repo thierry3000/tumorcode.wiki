@@ -26,14 +26,15 @@ Basic CMake usage is as follows
 ```
 $mkdir build  # create your build directory
 $cd build
-$cmake -DCMAKE_INSTALL_PREFIX=your_install_dir path_to_tumorcode
+$cmake -DCMAKE_INSTALL_PREFIX=/home/thierry/tc_install path_to_tumorcode
 $make
 $make install
 ```
 
 The install command is required since it copies generated python libraries to
 their proper place within the `py` subdirectory. Note that you can set `CMAKE_INSTALL_PREFIX`
-to your source directory, which is useful for development.
+to your source directory, which is useful for development. 
+Note that `/home/thierry/tc_install` is only an example here.
 
 ## Details
 Here is a list of debian packages you will need:
@@ -75,10 +76,14 @@ NumpyCPP is our C++ wrapper around the numpy C API. Get it by
 ```
 $cd numpycpp
 $mkdir build
-$cmake -DCMAKE_INSTALL_PREFIX=your_install_dir_defaulting_to_usr/local_or_something_like_that ../
+$cmake -DCMAKE_INSTALL_PREFIX=/home/thierry/tc_install ../
 $make
 $make install
 ```
+## Installing
+In order to use the command system wide you have to export the binary path to your system. With the bash system you can do this by adding the following line to your .bashrc file in the home folder.
+
+`export PATH=$PATH:/home/thierry/tc_install/bin`
 
 ## Issues
 
