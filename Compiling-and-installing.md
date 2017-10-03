@@ -95,7 +95,7 @@ If so, on Ubuntu 16 for instance, you have to compile h5py by yourself. Here is
 how you can achieve this:
 
 Install the requirements `sudo apt-get install cython python-mpi4py python-pkgconfig`.
-Then get the h5py source, e.g. from GitHub `git clone https://github.com/h5py`.
+Then get the h5py source, e.g. from GitHub `git clone https://github.com/h5py/h5py`.
 Then build and install by
 ```
 $cd h5py
