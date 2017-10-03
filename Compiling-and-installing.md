@@ -59,6 +59,7 @@ mpi-default-dev
 libmumps-dev
 libsuperlu-dev
 libhdf5-dev
+libhdf5-openmpi-dev
 libptscotch-dev
 binutils-dev
 libiberty-dev
