@@ -49,7 +49,6 @@ libboost-all-dev
 libboost-python-dev
 python-numpy
 python-matplotlib
-libboost-program-options-dev
 libpng16-dev
 libtbb-dev
 libeigen3-dev
