@@ -49,7 +49,7 @@ libboost-all-dev
 libboost-python-dev
 python-numpy
 python-matplotlib
-libpng16-dev
+libpng-dev
 libtbb-dev
 libeigen3-dev
 python-h5py
