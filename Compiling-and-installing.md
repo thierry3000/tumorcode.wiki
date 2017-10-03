@@ -58,7 +58,7 @@ povray
 mpi-default-dev
 libmumps-dev
 libsuperlu-dev
-libhdf5-openmpi-dev
+libhdf5-dev
 libptscotch-dev
 binutils-dev
 libiberty-dev
