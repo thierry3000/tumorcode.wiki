@@ -67,6 +67,7 @@ libtrilinos-*
 cimg-dev
 libcgal-dev
 libcgal-qt5-dev
+libann-dev
 `
 
 Our HDF5-cpp-wrapper is a lightweight c++ library around HDF5. Get it by
