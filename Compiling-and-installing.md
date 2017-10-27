@@ -5,9 +5,9 @@
 - cimg
 - boost
 - HDF5-cpp-wrapper
-(https://github.com/DaWelter/HDF5-cpp-wrapper)
+(https://github.com/DaWelter/HDF5-cpp-wrapper, provides C++ interface for HDF5, supported in hdf5 since 1.10)
 - numpycpp
-(https://github.com/DaWelter/numpycpp)
+(https://github.com/DaWelter/numpycpp, provides the C interface for numpy, added in boost since 1.63)
 
 ## Successfully built and run on
 - 4.1.11-gentoo-ARCH
