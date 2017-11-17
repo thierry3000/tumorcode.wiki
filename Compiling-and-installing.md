@@ -88,9 +88,17 @@ In order to use the command system wide you have to export the binary path to yo
 
 `export PATH=$PATH:/home/thierry/tc_install/bin`
 
+## Debug Mode
+We followed the python standards (https://docs.python.org/2.7/c-api/intro.html#debugging-builds), we designed the python interface of tumorcode in such a way that debugging builds are invoked with the `-d` flag of python. We give an example with holds true for all other cases. To run the vesselgenerator in debug mode execute:
+
+`python2 -d /home/thierry/tc_install/py/krebsjobs/submitVesselgeneration.py -h`
+
+
 ## Issues
 
 ### Linking problems with HDF5 and h5py
+17.11.17 we intended to remove this odd dependency for the current master branch. For reference we leave this information here.
+
 IMPORTANT: We fetch object references pertaining to the HDF5 library linked with
 h5py and use functions on them pertaining to the HDF5 lib linked to our code,
 assuming both libraries are the same. THIS MIGHT, HOWEVER, NOT BE THE CASE.
@@ -158,5 +166,5 @@ Unfortunately we are experiencing this bug, (https://github.com/trilinos/Trilino
 ### Compiling Trilinos without MPI
 
 We usually completely eliminate MPI from your build to avoid any potential for trouble.
-Therefore we compile the Trilinos suite by ourselves. To aid people
-in doing the same we provide configure scripts located in `install_helpers`.
+Therefore we compile the Trilinos suite by ourselves. To assist people
+in doing the same, we provide configure scripts located in `install_helpers`.
