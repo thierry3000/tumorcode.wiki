@@ -19,8 +19,7 @@
 ## Build process
 
 CMake is our build system. You most likely need to configure the build according
-to your system specifics. To do so we recommended to create a shell script with
-the call to cmake. We have several examples in the `install_helpers` directory.
+to your system specifics. To do so, we recommend you to create a shell script which contains the call to cmake while storing all your personal options. We have several examples in the `install_helpers` directory.
 
 Basic CMake usage is as follows
 ```
@@ -34,7 +33,7 @@ $make install
 The install command is required since it copies generated python libraries to
 their proper place within the `py` subdirectory. Note that you can set `CMAKE_INSTALL_PREFIX`
 to your source directory, which is useful for development. 
-Note that `/home/thierry/tc_install` is only an example here.
+Note that `/home/thierry/tc_install` is only an example here. Using the curses based interface `ccmake` might also be an option to configure your builds.
 
 ## Details
 Here is a list of debian packages you will need:
