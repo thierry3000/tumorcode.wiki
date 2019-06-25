@@ -21,6 +21,15 @@
 CMake is our build system. You most likely need to configure the build according
 to your system specifics. To do so, we recommend you to create a shell script which contains the call to cmake while storing all your personal options. We have several examples in the `install_helpers` directory.
 
+An example usage of our `install_helpers` on Ubuntu 16.04 works as follows:
+```
+$mkdir build  # create your build directory
+$cd build
+$./ /path/to/source/directory/tumorcode/install_helpers/do-configure-tumorcode-ubuntu16.sh /path/to/source/directory/tumorcode
+$make
+$make install
+```
+
 Basic CMake usage is as follows
 ```
 $mkdir build  # create your build directory
