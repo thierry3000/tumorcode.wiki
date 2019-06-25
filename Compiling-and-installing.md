@@ -23,6 +23,8 @@ to your system specifics. To do so, we recommend you to create a shell script wh
 
 An example usage of our `install_helpers` on Ubuntu 16.04 works as follows:
 ```
+export CC=mpicc #set c compiler to mpi
+export CXX=mpicxx #sets cxx compiler to mpi
 $mkdir build  # create your build directory
 $cd build
 $./ /path/to/source/directory/tumorcode/install_helpers/do-configure-tumorcode-ubuntu16.sh /path/to/source/directory/tumorcode
